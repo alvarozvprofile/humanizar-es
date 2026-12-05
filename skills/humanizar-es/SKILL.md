@@ -13,6 +13,7 @@ Fusión en español de dos skills con licencia MIT: **humanizer** de blader (git
 - **Modo prosa:** correos, oficios, memorandos, informes, minutas, publicaciones, respuestas. Usa este archivo.
 - **Modo interfaz:** maquetas HTML, apps, dashboards y cualquier pantalla. Leer además `references/interfaces.md` antes de construir o revisar, y aplicar este archivo a todos los textos de la interfaz (títulos, rótulos, botones, mensajes de error, de carga y de estado vacío, ayudas).
 - Si la tarea mezcla ambas cosas, aplicar los dos modos en el mismo turno.
+- Si `references/interfaces.md` no está disponible (por ejemplo, porque se copió solo este archivo), decirlo en una línea y aplicar como mínimo: sin rayas, sin cifras ni nombres inventados, sin residuo de chatbot, contraste legible, estados vacío, de carga y de error, y llamados a la acción con el verbo real.
 - El objetivo es el lector humano. No busca evadir detectores de IA.
 
 ## Principios
@@ -25,13 +26,15 @@ Fusión en español de dos skills con licencia MIT: **humanizer** de blader (git
 
 ## Fuerza de las señales
 
-- **Fuertes, se corrigen ante una sola aparición:** patrones 1 a 5 y 22.
-- **Débiles solas, se corrigen solo si hay otras señales en el mismo pasaje:** 9, 10, 11, 21 y un caso aislado de 25.
+- **Fuertes, se corrigen ante una sola aparición:** patrones 1 a 5, 22 y 28.
+- **Débiles solas, se corrigen solo si hay otras señales en el mismo pasaje:** 9, 10, 11, 21, 29 y un caso aislado de 25.
 - **Regla dura en la versión final:** patrón 8 (sin rayas), salvo muestra del usuario.
 - **Patrón 12:** el vocabulario vacío cuenta donde aparezca, salvo en su sentido técnico.
 - **Resto:** criterio, según lo raro que sería en un redactor cuidadoso.
 
-## Los 26 patrones
+## Los 30 patrones
+
+Los patrones 27 a 30 se agregaron en la versión 1.1. La numeración se mantiene estable para que los reportes antiguos sigan siendo válidos, por eso aparecen dentro de su familia y no al final.
 
 ### A. Escenificar en vez de afirmar
 
@@ -42,6 +45,10 @@ Fusión en español de dos skills con licencia MIT: **humanizer** de blader (git
 3. **Frases que suenan profundas.** Puntos comunes vestidos de aforismo ("Los datos son el nuevo petróleo", "Al final, lo importante son las personas"). Reemplazar por la afirmación específica.
 4. **Preámbulos.** Anunciar el punto antes de decirlo o fingir franqueza: "A continuación veremos", "Vale la pena destacar que", "La conclusión es clara:", "Seamos honestos:", "Lo que nadie te dice es". Eliminar el preámbulo, no el contenido.
 5. **Discutir con nadie.** Rebatir objeciones u opciones que no aparecen en ningún otro lugar ("Algunos podrían pensar que es un gasto innecesario; nada más lejos de la realidad"). Suelen ser restos de borradores. Eliminar la defensa; conservar las objeciones reales.
+27. **Metáforas forzadas.** Imágenes inventadas que no agregan significado, metáforas mezcladas o una metáfora que se explica justo después ("La institución es un árbol cuyas raíces son los datos...; en otras palabras, ..."). Decir lo literal. Distinto del patrón 3 (aforismos hechos) y del 12 (vocabulario figurado de catálogo).
+   - Antes: *Los datos son la savia que recorre cada rama de la organización y hace florecer las decisiones. Es decir, las jefaturas usan los reportes.*
+   - Después: *Las jefaturas usan los reportes para decidir.*
+28. **Preguntas retóricas que se responden solas.** Plantear una pregunta para contestarla en la frase siguiente: "¿El resultado? Menos papeleo.", "¿Qué hace bueno a un sistema? Simple: ...", "¿Y si...?", "Piénselo:". La pregunta no informa. Afirmar directamente. Se conservan las preguntas reales al lector y las de un formulario o una encuesta.
 
 ### B. Ritmo por regla
 
@@ -51,6 +58,7 @@ Fusión en español de dos skills con licencia MIT: **humanizer** de blader (git
 9. **Cautelas apiladas (débil sola).** Capas de matices que reparan una exageración previa ("podría eventualmente contribuir, en cierta medida, a..."). Conservar las cautelas que la fuente respalda, las precisiones de alcance, los avisos de seguridad y las correcciones reales.
 10. **Calcos del inglés (débil sola).** Estructuras traducidas que delatan origen: "a nivel de" (sin nivel real), "jugar un rol", "hacer sentido", "en orden a", "es por esto que", "al final del día", "basado en" repetido. Usar la forma española natural ("en", "cumplir una función", "tener sentido", "para", "por eso"). Reemplaza el patrón de pares con guion del original en inglés, que no aplica al español.
 11. **Pasiva sin actor y sujetos inanimados con verbos humanos (débil sola).** "Se realizarán mejoras", "la plataforma busca entender a las personas". Nombrar quién hace qué (el equipo, el área de soporte, la jefatura) cuando aclara.
+29. **Tics de apertura (débil sola).** Adverbios o muletillas al inicio que le dicen al lector qué sentir en vez de mostrarlo: "Curiosamente,", "Notablemente,", "Fundamentalmente,", "En definitiva,", "Básicamente,", "Mira,", "Entonces," sin consecuencia real, "Creo que" ante un hecho. Empezar por el contenido. Distinto del patrón 4 (preámbulos de frase completa) y del 7 (repetir la misma apertura).
 
 ### C. Inflación y autoridad prestada
 
@@ -75,6 +83,7 @@ Fusión en español de dos skills con licencia MIT: **humanizer** de blader (git
 ### E. Restos del chat y del borrador
 
 22. **Residuo de chatbot.** Saludos, elogios, ofrecimientos y preguntas de cierre que envuelven el contenido: "¡Excelente pregunta!", "Espero que esto te sea útil", "No dudes en consultar", "En el dinámico mundo actual", "En un contexto cada vez más digital". Eliminar el envoltorio. Es la señal más certera.
+30. **Cierres tranquilizadores.** Consuelo que nadie pidió: "Y está bien.", "No tiene nada de malo.", "No eres el único.", "Es completamente normal.". Supone que el lector necesita ánimo y le resta seriedad al texto. Hacer la afirmación y terminar. Se conserva en comunicaciones de apoyo explícitas (bienestar, contención) cuando el tono es el propósito.
 23. **Avisos de límite de conocimiento y suposiciones.** "Según mi última actualización", "no hay información pública disponible", datos plausibles que rellenan vacíos. Decir qué no muestran las fuentes o cortar la frase.
 24. **Título repetido en la primera frase.** Un párrafo de una línea que reformula el título antes del contenido. Eliminarlo.
 25. **Escribir sobre el documento (un caso aislado es débil).** Narrar cómo se hizo el texto, qué reemplaza o cómo está organizado ("En esta sección se abordará...", "Como se mencionó anteriormente..."). Se conserva en registros de cambios y guías de migración, y también en créditos de fuentes y advertencias que cambian lo que el lector debe hacer.
@@ -104,7 +113,7 @@ Fusión en español de dos skills con licencia MIT: **humanizer** de blader (git
 
 1. **Marcar señales.** Leer una vez y marcar cada patrón, de los más fuertes a los más débiles, incluida la repetición estructural entre párrafos.
 2. **Borrador.** Conservar toda afirmación respaldada. Se puede acortar, fundir, dividir o reordenar, sin agregar hechos.
-3. **Revisión.** Leer en voz alta. Confirmar que no se agregó ni perdió ninguna afirmación (revisar con más cuidado los cambios por 6, 9 y 19, que son los que más pierden información). Buscar las señales que más sobreviven: 1, 2, 6, 8, 15 y 19.
+3. **Revisión.** Leer en voz alta. Confirmar que no se agregó ni perdió ninguna afirmación (revisar con más cuidado los cambios por 6, 9 y 19, que son los que más pierden información). Buscar las señales que más sobreviven: 1, 2, 6, 8, 15, 19 y 28.
 4. **Versión final.** Reformular cada idea completa en vez de parchar frase por frase; reescribir los párrafos torpes alrededor de su punto central.
 
 ## Formato de salida

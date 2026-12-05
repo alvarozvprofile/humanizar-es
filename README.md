@@ -16,7 +16,7 @@ Las herramientas que corrigen esto suelen estar pensadas para el inglés. Sus li
 
 humanizar-es junta dos proyectos con licencia MIT que ya resolvían bien cada mitad del problema, los traduce y los ajusta al idioma:
 
-- [blader/humanizer](https://github.com/blader/humanizer) para la prosa: 26 patrones basados en la guía [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) de Wikipedia, con un sistema de fuerza de señales.
+- [blader/humanizer](https://github.com/blader/humanizer) para la prosa: los patrones basados en la guía [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) de Wikipedia, con un sistema de fuerza de señales.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) para las interfaces: reglas absolutas, técnica con propósito y un piso de vitalidad para que el diseño no quede genérico.
 
 El objetivo es el lector. No está hecha para engañar a detectores de IA.
@@ -61,7 +61,7 @@ Con texto pegado, la salida tiene tres partes: el borrador, las señales que sob
 
 > **Después.** Lanzamos una plataforma nueva para gestionar las solicitudes. La idea es que el equipo pase menos tiempo en papeleo.
 
-Señales corregidas: 22, 1, 6, 12, 13, 16 y 2. Antes de publicar, la skill preguntaría qué solicitudes cubre y desde cuándo funciona, porque el original no lo dice y no lo va a inventar.
+Señales corregidas: 22, 1, 6, 12, 13, 16, 28 y 2. Antes de publicar, la skill preguntaría qué solicitudes cubre y desde cuándo funciona, porque el original no lo dice y no lo va a inventar.
 
 **Párrafo de informe**
 
@@ -77,7 +77,7 @@ Señales corregidas: 22, 18, 12, 4, 1, 6, 15 y 17. La frase sobre "diversos estu
 
 ## Qué detecta
 
-Los patrones 1 a 5 y el 22 se corrigen al primer caso. Los marcados como débiles solo cuentan si aparecen junto a otras señales.
+Los patrones 1 a 5, el 22 y el 28 se corrigen al primer caso. Los marcados como débiles solo cuentan si aparecen junto a otras señales.
 
 | # | Patrón | Ejemplo |
 |---|---|---|
@@ -87,6 +87,8 @@ Los patrones 1 a 5 y el 22 se corrigen al primer caso. Los marcados como débile
 | 3 | Frases que suenan profundas | Los datos son el nuevo petróleo |
 | 4 | Preámbulos | Cabe destacar que, La conclusión es clara: |
 | 5 | Discutir con nadie | Algunos podrían pensar que... nada más lejos de la realidad |
+| 27 | Metáforas forzadas | los datos son la savia que hace florecer las decisiones |
+| 28 | Preguntas que se responden solas | ¿El resultado? Menos papeleo. |
 | **B** | **Ritmo por regla** | |
 | 6 | Tríadas forzadas | eficiencia, transparencia y excelencia |
 | 7 | Aperturas repetidas | Además... Asimismo... Por otra parte... |
@@ -94,6 +96,7 @@ Los patrones 1 a 5 y el 22 se corrigen al primer caso. Los marcados como débile
 | 9 | Cautelas apiladas (débil) | podría eventualmente, en cierta medida |
 | 10 | Calcos del inglés (débil) | hacer sentido, jugar un rol, a nivel de |
 | 11 | Pasiva sin actor (débil) | se realizarán mejoras |
+| 29 | Tics de apertura (débil) | Curiosamente, Básicamente, En definitiva |
 | **C** | **Inflación y autoridad prestada** | |
 | 12 | Vocabulario vacío | potenciar, robusto, sinergia, de vanguardia |
 | 13 | Importancia inflada | marca un hito, un nuevo paradigma |
@@ -108,13 +111,14 @@ Los patrones 1 a 5 y el 22 se corrigen al primer caso. Los marcados como débile
 | 21 | Comillas como énfasis (débil) | el "nuevo" sistema |
 | **E** | **Restos del chat y del borrador** | |
 | 22 | Residuo de chatbot | ¡Excelente pregunta!, Espero que te sea útil |
+| 30 | Cierres tranquilizadores | Y está bien. No tiene nada de malo. |
 | 23 | Avisos de límite de conocimiento | según mi última actualización |
 | 24 | Título repetido en la primera frase | |
 | 25 | Escribir sobre el documento | En esta sección se abordará |
 | **F** | **Lector equivocado** | |
 | 26 | Reexplicar lo que el lector ya sabe | |
 
-La definición completa de cada patrón está en [`SKILL.md`](skills/humanizar-es/SKILL.md).
+Los patrones 27 a 30 llegaron en la versión 1.1 y se ubican dentro de su familia para no cambiar la numeración anterior. La definición completa de cada patrón está en [`SKILL.md`](skills/humanizar-es/SKILL.md).
 
 ## Qué no toca
 

@@ -16,7 +16,7 @@ Most tools that fix this were built for English. Their lists cover *delve*, *tap
 
 humanizar-es merges two MIT-licensed projects that each solved half of the problem, translates them and fits them to the language:
 
-- [blader/humanizer](https://github.com/blader/humanizer) for prose: 26 patterns based on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), with a signal-strength system.
+- [blader/humanizer](https://github.com/blader/humanizer) for prose: the patterns based on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), with a signal-strength system.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) for interfaces: hard rules, technique only with a written purpose, and a vitality floor so designs don't come out generic.
 
 It is written for human readers. It is not meant to fool AI detectors.
@@ -55,7 +55,7 @@ For pasted text, the output has three parts: the draft, the signals that survive
 
 ## What it detects
 
-26 patterns in six groups: staging instead of stating, rhythm by rule, inflation and borrowed authority, formatting by rule, chat and draft leftovers, and writing for the wrong reader. Patterns 1 to 5 and 22 are fixed on a single occurrence; the weak ones only count next to other signals. See the table in the [Spanish README](README.md#qué-detecta) and the full definitions in [`SKILL.md`](skills/humanizar-es/SKILL.md).
+30 patterns in six groups (27 to 30, added in v1.1: forced metaphors, self-answered rhetorical questions, sentence-opener tics and reassurance kickers, are filed inside their groups so earlier numbers stay stable): staging instead of stating, rhythm by rule, inflation and borrowed authority, formatting by rule, chat and draft leftovers, and writing for the wrong reader. Patterns 1 to 5 and 22 are fixed on a single occurrence; the weak ones only count next to other signals. See the table in the [Spanish README](README.md#qué-detecta) and the full definitions in [`SKILL.md`](skills/humanizar-es/SKILL.md).
 
 ## Changes from humanizer
 
