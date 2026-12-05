@@ -1,0 +1,12 @@
+{
+  "name": "humanizar-es",
+  "owner": { "name": "alvarozvprofile" },
+  "plugins": [
+    {
+      "name": "humanizar-es",
+      "source": "./",
+      "description": "Reescribe en español textos con rasgos de IA para que suenen escritos por una persona, y filtra el slop visual de maquetas, apps y dashboards.",
+      "version": "1.0.0"
+    }
+  ]
+}

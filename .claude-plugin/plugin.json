@@ -1,0 +1,10 @@
+{
+  "name": "humanizar-es",
+  "description": "Reescribe en español textos con rasgos de IA para que suenen escritos por una persona, y filtra el slop visual de maquetas, apps y dashboards.",
+  "version": "1.0.0",
+  "author": { "name": "alvarozvprofile" },
+  "homepage": "https://github.com/alvarozvprofile/humanizar-es",
+  "repository": "https://github.com/alvarozvprofile/humanizar-es",
+  "license": "MIT",
+  "keywords": ["skill", "español", "spanish", "humanizer", "anti-slop", "writing"]
+}
