@@ -48,7 +48,7 @@ Cada técnica se permite solo si sirve a jerarquía, identidad o legibilidad y l
 
 - **Color y degradados**: no usar por defecto azul-morado, azul-cian, morado-rosa, neón, pasteles, esferas radiales, fondos con brillo. Un degradado que separa niveles de jerarquía es oficio; uno que cubre toda la página es slop.
 - **Íconos**: nada de chispas, estrellas, varitas, rayos, diamantes, robots u orbes como íconos de función. Elegir un set por relevancia, no por su "look". Sin ícono adecuado, ninguno.
-- **Tipografía**: nada de monoespaciada grande por estética "terminal" ni etiquetas en MAYÚSCULAS con interletrado amplio. Justificar la fuente por carácter.
+- **Tipografía**: nada de monoespaciada grande por estética "terminal" ni etiquetas en MAYÚSCULAS con interletrado amplio. Justificar la fuente por carácter. Una sans-serif común (Inter, por ejemplo) es válida si la razón está escrita; lo que se rechaza es elegirla por defecto.
 - **Fondos**: nada de cuadrícula, plano técnico, papel milimetrado o puntos sin propósito de identidad.
 - **Flechas en botones (→ ↗)**: no en todos; solo con propósito.
 - **Insignias tipo cápsula** ("Nuevo", "Beta", "Con IA"): solo si reflejan un estado real. Prohibida la cápsula sobre el H1 que repite lo que dice el título.
@@ -112,13 +112,13 @@ Referencias: #767676 sobre blanco = 4,54 (pasa justo); #777777 sobre blanco = 4,
 
 ## Reporte de entrega (obligatorio)
 
-Antes de entregar, incluir un reporte **PASA/FALLA**, una línea por ítem, con evidencia concreta en cada PASA. Si hay una FALLA, corregir y volver a correr el reporte; no se entrega con FALLA.
+Antes de entregar, incluir un reporte **PASA/FALLA**, una línea por ítem, con evidencia concreta en cada PASA. Si hay una FALLA, corregir y volver a correr el reporte; no se entrega con FALLA. El resumen de otro flujo de trabajo (un plan, un registro de commits, la conversación) no reemplaza este reporte.
 
 1. **Lectura de diseño y diales** declarados y coherentes con el resultado.
 2. **Reglas absolutas 1 a 19**: cada una PASA con evidencia (ej.: "Contraste PASA: #1F3B2D sobre #FFFFFF = 12,2:1"; "Interactivos PASA: Exportar descarga CSV, filtro por sede filtra la tabla, menú móvil abre y cierra, consola sin errores").
 3. **Técnicas con propósito**: lista de técnicas usadas con su razón en una línea.
 4. **Vitalidad**: punto focal por pantalla, espacio estructural, un acento, motivo de identidad.
 5. **Oficio y consistencia**: sin plantillas de IA, paleta acotada, razones escritas para color, layout, tipografía, espaciado, tarjetas e íconos.
-6. **Textos**: revisados con los 26 patrones de `SKILL.md` en modo integrado; sin rayas, sin cifras ni nombres inventados, llamados a la acción específicos. Indicar en una línea los patrones corregidos (por número) o "sin señales".
+6. **Textos**: revisados con los 30 patrones de `SKILL.md` en modo integrado; sin rayas, sin cifras ni nombres inventados, llamados a la acción específicos. Indicar en una línea los patrones corregidos (por número) o "sin señales".
 
 Si la maqueta se construyó sin dirección de diseño, el reporte comienza con: **"Borrador sin dirección (ENERGÍA 1 / RITMO 1 / MOVIMIENTO 1)"**.
